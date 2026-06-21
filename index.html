@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Hash Generator</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+        <header>
+            <h1>Hash Generator</h1>
+            <p>Generate a SHA-256 hash from any text</p>
+        </header>
+
+        <main>
+            <div class="generator-box">
+                <textarea id="text-input" placeholder="Enter text to hash..."></textarea>
+
+                <button id="hash-btn">Generate Hash</button>
+
+                <div class="output-box" id="output-box">
+                    <p class="output-label">SHA-256</p>
+                    <p class="hash-result" id="hash-result">Your hash will appear here...</p>
+                    <button class="copy-btn" id="copy-btn">Copy</button>
+                </div>
+            </div>
+        </main>
+
+        <script src="app.js"></script>
+    </body>
+</html>
